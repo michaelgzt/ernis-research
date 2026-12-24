@@ -3,8 +3,9 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>{% if page.title and page.title != "Home" %}{{ page.title }} | {% endif %}{{ site.title }}</title>
-    <meta name="description" content="{{ page.summary | default: site.description }}">
+    <title>{{ page.hero_title | default: page.title | escape }} | {{ site.title | escape }}</title>
+    <meta name="description" content="{{ page.summary | default: site.description | escape }}">
+    <link rel="icon" type="image/svg+xml" href="{{ '/assets/images/brand/ernis-icon.svg' | relative_url }}">
     <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}?v={{ site.time | date: '%s' }}">
     {% if page.layout == "post" %}
       <link rel="stylesheet" href="{{ '/assets/css/markdown-github.css' | relative_url }}">

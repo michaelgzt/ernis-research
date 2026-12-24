@@ -1,11 +1,25 @@
-- image: /assets/images/team/ubicomp2026.jpeg
-  caption: Group photo with students at UbiComp 2026 in Shanghai.
+- image: /assets/images/gallery/ubicomp2026.webp
+  thumbnail: /assets/images/gallery/ubicomp2026-thumb.webp
+  title: UbiComp 2026
+  location: Shanghai, China
+  caption: Three members of the group at UbiComp in Shanghai
 
-- image: /assets/images/team/ncn2025.jpeg
-  caption: Team photo during Neuromoprhic Computing Netherlands workshop (NCN) 2025 at TU Delft.
+- image: /assets/images/gallery/ncn2025.webp
+  thumbnail: /assets/images/gallery/ncn2025-thumb.webp
+  title: Neuromorphic Computing Netherlands 2025
+  location: Delft, Netherlands
+  caption: The team on stage at TU Delft
 
-- image: /assets/images/team/embc2025.jpeg
-  caption: Presenting our accepted paper at EMBC 2025 in Copenhagen.
+- image: /assets/images/gallery/embc2025.webp
+  thumbnail: /assets/images/gallery/embc2025-thumb.webp
+  thumbnail_position: 35%
+  title: EMBC 2025
+  location: Copenhagen, Denmark
+  caption: Poster presentation with the team at EMBC
 
-- image: /assets/images/team/ijcnn2025.jpeg
-  caption: Group photo at gelato shop in Rome after presenting our papers at IJCNN 2025.
+- image: /assets/images/gallery/ijcnn2025.webp
+  thumbnail: /assets/images/gallery/ijcnn2025-thumb.webp
+  thumbnail_position: 5%
+  title: Gelato after IJCNN 2025
+  location: Rome, Italy
+  caption: The group enjoying gelato after presenting papers in Rome

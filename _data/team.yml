@@ -1,166 +1,197 @@
 - name: Dr. Tao Sun
-  role: Postdoctoral Researcher
-  affiliation: Department of Advanced Computing Sciences, Maastricht University
-  bio: "Tao is currently a senior researcher in our team leading research projects and contributing to computer science education. He works on spiking neural networks and neuromorphic computing for speech processing and bio-medical applications."
-  email: tao.sun@maastrichtuniversity.nl
-  photo: /assets/images/team/tao-sun.jpeg
-  classes:
-    - Team Members
-  status: currents
+  role: Postdoctoral researcher
+  status: current
   start_year: 2025
+  portrait: /assets/images/portraits/tao-sun.webp
+  bio: Tao develops spiking networks for speech processing and biomedical applications.
+  topic: Speech and medical imaging
+  research: Tao co-authored two studies using spiking networks. One tested how much computation SpeechMamba could skip during speech recognition. The other combined three views of an MRI scan to map brain tumors and estimate uncertainty.
+  links:
+    - label: IJCNN 2026
+      url: https://arxiv.org/abs/2606.01135
+    - label: ISBI 2026
+      url: https://arxiv.org/abs/2601.16652
+  email: tao.sun@maastrichtuniversity.nl
+  affiliation: Department of Advanced Computing Sciences, Maastricht University
+
+- name: Aurora Pia Ghiardelli
+  role: Junior researcher
+  status: current
+  start_year: 2024
+  portrait: /assets/images/portraits/aurora-pia.webp
+  bio: Aurora studies neural signals and uses spiking networks to map brain tumors.
+  topic: Neural signals and brain imaging
+  research: Aurora developed a way to segment brain tumors with spiking networks during her ERNIS internship. Her master’s thesis at imec on processing intracortical signals won the FSE thesis award. She joined ERNIS as a junior researcher in November 2026.
+  links:
+    - label: ISBI 2026 paper
+      url: https://arxiv.org/abs/2601.16652
+  email: aurorapia.ghiardelli@maastrichtuniversity.nl
+  affiliation: Department of Advanced Computing Sciences, Maastricht University
+
+- name: Tim Dick
+  role: PhD candidate
+  status: current
+  start_year: 2025
+  portrait: /assets/images/portraits/tim-dick.webp
+  bio: Tim explores connections between computational neuroscience and brain-inspired computing.
+  topic: How we hear complex sounds
+  research: Tim studies auditory scene analysis, including how computational models can distinguish sounds that occur together. His PhD at Maastricht University’s MACSBio combines computational neuroscience and deep learning. Prof. Elia Formisano co-supervises his research.
+  links:
+    - label: Auditory research group
+      url: https://mbic-auditorylab.nl/home/people/
+  affiliation: MACSBio Systems Biology & Bioinformatics, Maastricht University
+
+- name: Frederik Grüneberg
+  role: Master’s student in AI
+  status: current
+  start_year: 2026
+  portrait: /assets/images/portraits/frederik-grueneberg.webp
+  bio: Frederik studies how neuromorphic hardware can help correct errors in quantum computers.
+  topic: Quantum error correction
+  research: Frederik began his AI master’s thesis at ERNIS in 2026 under Dr. Guangzhi Tang’s supervision. He investigates how brain-inspired computing could reduce the computational work needed to correct errors in quantum computers.
+  links:
+    - label: LinkedIn
+      url: https://www.linkedin.com/in/frederik-gr%C3%BCneberg/
+  affiliation: Department of Advanced Computing Sciences, Maastricht University
+
+- name: Joshua Kramer
+  role: Master’s student in AI
+  status: current
+  start_year: 2026
+  portrait: /assets/images/portraits/joshua-kramer.webp
+  bio: Joshua explores how small language models can support diabetes care on edge devices.
+  topic: On-device AI for diabetes care
+  research: Joshua ran small language models on NVIDIA Jetson during his internship. He and Guangzhi Tang published a WearAgent paper on an interactive assistant for people with type 1 diabetes that uses continuous glucose readings. He now works on his thesis at imec.
+  links:
+    - label: WearAgent 2026
+      url: https://wearagent.github.io/
+    - label: UbiComp award
+      url: https://www.ubicomp.org/ubicomp-iswc-2026/awards-all/
+  affiliation: imec & Department of Advanced Computing Sciences, Maastricht University
+
+- name: Tudor Hermenean
+  role: Master’s student in AI
+  status: current
+  start_year: 2025
+  portrait: /assets/images/portraits/tudor-hermenean.webp
+  bio: Tudor uses event cameras and programmable hardware to detect people with minimal delay.
+  topic: Low-latency person detection
+  research: Tudor built a person detector with a Prophesee 1‑megapixel event camera and an AMD KV260 board. He used programmable hardware to process changes in the scene with minimal delay. He is continuing his master’s research at imec with Dr. Guangzhi Tang.
+  affiliation: imec & Department of Advanced Computing Sciences, Maastricht University
 
 - name: Laurent Chen
-  role: Junior Researcher
-  affiliation: Department of Advanced Computing Sciences, Maastricht University
-  bio: 'Laurent worked as a Junior Researcher on our NWO AiNed XS project in collaboration with TU Dresden until September 2026. He researched asynchronous event-driven neural networks for neuromorphic supercomputing. He also completed his master’s thesis at ERNIS, developing a software simulation and training framework for asynchronous neural networks.'
-  photo: /assets/images/team/laurent-chen.jpeg
-  classes:
-    - Previous Members
+  role: Junior researcher
   status: alumni
   start_year: 2025
   end_year: 2026
+  portrait: /assets/images/portraits/laurent-chen.webp
+  bio: Laurent built tools to train and simulate asynchronous neural networks.
+  topic: Neuromorphic supercomputing
+  research: For his master’s thesis at ERNIS, Laurent built a framework to train and simulate networks whose neurons update at different times. He then worked with TU Dresden on the NWO AiNed XS project until September 2026.
+  affiliation: Department of Advanced Computing Sciences, Maastricht University
 
 - name: Dr. Afsana Khan
-  role: PhD Graduate
-  affiliation: Department of Advanced Computing Sciences, Maastricht University
-  bio: 'Afsana defended her PhD thesis, “Unlocking Value of Data with Vertical Federated Learning,” on 11 June 2026. She was supervised by Prof. Anna Wilbik and co-supervised by Dr. Marijn ten Thij and Dr. Guangzhi Tang. <a href="https://www.maastrichtuniversity.nl/events/phd-defence-afsana-khan">View her PhD defence details</a>.'
-  interests:
-    - Federated Learning
-    - Data Fusion
-  photo: /assets/images/team/afsana-khan.jpeg
-  classes:
-    - Previous Members
+  role: PhD graduate
   status: alumni
   start_year: 2022
   end_year: 2026
-
-- name: Tim Dick
-  role: PhD Candidate
-  affiliation: MACSBio Systems Biology & Bioinformatics, Maastricht University
-  bio: "Co-supervised with Prof. Elia Formisano"
-  interests:
-    - Brain-inspired Computing
-    - Computational Neuroscience
-  photo: /assets/images/team/tim-dick.jpeg
-  classes:
-    - PhD Students
-  status: current
-  start_year: 2025
+  portrait: /assets/images/portraits/afsana-khan.webp
+  bio: Afsana studied how organizations can train models together using different data about the same people.
+  topic: Vertical federated learning
+  research: Afsana defended her PhD thesis, “Unlocking Value of Data with Vertical Federated Learning,” on 11 June 2026. Prof. Anna Wilbik supervised her research with Dr. Marijn ten Thij and Dr. Guangzhi Tang.
+  links:
+    - label: PhD defence
+      url: https://www.maastrichtuniversity.nl/events/phd-defence-afsana-khan
+  affiliation: Department of Advanced Computing Sciences, Maastricht University
 
 - name: Sepideh Ghanaat
-  role: Master Student (Master AI)
-  affiliation: Department of Advanced Computing Sciences, Maastricht University
-  bio: 'Sepideh completed her master’s thesis at ERNIS in 2026 on optimizing asynchronous spiking neural networks on the SpiNNaker2 neuromorphic processor.'
-  photo: /assets/images/team/sepideh-ghanaat.jpeg
-  classes:
-    - Previous Members
+  role: Master’s student in AI
   status: alumni
   start_year: 2026
   end_year: 2026
-
-- name: Frederik Grüneberg
-  role: Master Student (Master AI)
+  portrait: /assets/images/portraits/sepideh-ghanaat.webp
+  bio: Sepideh optimized spiking neural networks for the SpiNNaker2 processor.
+  topic: Asynchronous computation
+  research: Sepideh completed her master’s thesis at ERNIS in 2026. She investigated how to run spiking networks efficiently on SpiNNaker2 when neurons update independently rather than in synchronized steps.
   affiliation: Department of Advanced Computing Sciences, Maastricht University
-  bio: 'Frederik started his master’s thesis at ERNIS in 2026 under the supervision of Dr. Guangzhi Tang. He works on efficient neuromorphic methods for quantum error correction.'
-  website: "https://www.linkedin.com/in/frederik-gr%C3%BCneberg/"
-  photo: /assets/images/team/frederik-grueneberg.png
-  classes:
-    - Master Students
-  status: current
-  start_year: 2026
-
-- name: Joshua Kramer
-  role: Master Student (Master AI)
-  affiliation: imec & Department of Advanced Computing Sciences, Maastricht University
-  bio: 'Joshua completed his research internship at ERNIS on small language models at the edge using NVIDIA Jetson. His paper with Dr. Guangzhi Tang, “Edge Interactive Agent for Type 1 Diabetes Self-Management with Continuous Glucose Monitoring,” was published at the WearAgent workshop at UbiComp/ISWC 2026. He is now working on his master’s thesis at imec under the continued supervision of Dr. Guangzhi Tang. <a href="https://wearagent.github.io/">View the workshop programme</a>.'
-  photo: /assets/images/team/joshua-kramer.jpeg
-  classes:
-    - Master Students
-  status: current
-  start_year: 2026
-
-- name: Aurora Pia Ghiardelli
-  role: Junior Researcher
-  affiliation: Department of Advanced Computing Sciences, Maastricht University
-  bio: 'Aurora joined ERNIS as a Junior Researcher in November 2026 after completing her master’s thesis at imec on intracortical neural signal processing, jointly supervised by Dr. Yao-Hong Liu (imec), and winning the FSE thesis award. Her earlier research internship at ERNIS developed a reliable, energy-efficient framework for 3D brain tumor segmentation using spiking neural networks, resulting in a paper accepted at ISBI 2026. <a href="https://arxiv.org/abs/2601.16652">Read her ISBI paper</a>.'
-  email: aurorapia.ghiardelli@maastrichtuniversity.nl
-  photo: /assets/images/team/aurora-pia.jpeg
-  classes:
-    - Team Members
-  status: current
-  start_year: 2024
 
 - name: Bas Körver
-  role: Master Student (Master AI)
-  affiliation: Department of Advanced Computing Sciences, Maastricht University
-  bio: 'Bas completed his master’s thesis at ERNIS in 2026 on event-based vision and automated data collection for biodiversity monitoring of insects. He has a paper published at the NeVi workshop at ECCV 2026. <a href="https://openreview.net/pdf?id=ttipftOZwD">Read the paper</a>.'
-  photo: /assets/images/team/bas-korver.jpeg
-  classes:
-    - Previous Members
+  role: Master’s student in AI
   status: alumni
   start_year: 2025
   end_year: 2026
-
-- name: Francesca Rivelli
-  role: Master Student (Master AI)
+  portrait: /assets/images/portraits/bas-korver.webp
+  bio: Bas used event cameras to automate data collection for insect monitoring.
+  topic: Tracking insect biodiversity
+  research: Bas completed his master’s thesis at ERNIS in 2026. He studied how cameras that record changes in a scene could automate data collection for insect biodiversity surveys. He published this work at the NeVi workshop at ECCV 2026.
+  links:
+    - label: NeVi 2026 paper
+      url: https://openreview.net/pdf?id=ttipftOZwD
   affiliation: Department of Advanced Computing Sciences, Maastricht University
-  bio: 'Francesca finished her master research internship project at ERNIS. Her work on ultra-efficient intracortical neural decoding using adaptively pruned spiking neural networks is published at EMBC 2025, the premier scientific conference for biomidical engineering. She presented the poster of her paper in EMBC at Copenhagen in the summer of 2025. <a href="https://ieeexplore.ieee.org/abstract/document/11254088">See her paper here</a>.'
-  classes:
-    - Previous Members
-  status: alumni
-  start_year: 2024
-  end_year: 2025
-
-- name: Ismael Gomez Garrido
-  role: Master Student (Master AI)
-  affiliation: Department of Advanced Computing Sciences, Maastricht University
-  bio: 'Ismael finished his master thesis at ERNIS. His work shows it is possible to perform full integer arithmetic online training for spiking neural networks, paving the way for very efficient neural network training on embedded devices. His thesis work is published at ICANN 2025 and he gave an oral presentation on the paper in the conference at Kaunas in September of 2025. <a href="https://link.springer.com/chapter/10.1007/978-3-032-04558-4_45">See his paper here</a>.'
-  photo: /assets/images/team/ismael-gomez.jpeg
-  classes:
-    - Previous Members
-  status: alumni
-  start_year: 2024
-  end_year: 2025
-
-- name: Sudi Wang
-  role: Master Student (Master Data Science and Decision Making)
-  affiliation: Department of Advanced Computing Sciences, Maastricht University
-  bio: 'Sudi finished her master thesis at ERNIS. Her project worked on KV-cache compression for LLMs using recurrent memory states and efficient training policies. She was invited to give an oral presentation of her thesis work in the Application in AI track of NWO ICT.OPEN 2025.'
-  photo: /assets/images/team/sudi-wang.jpeg
-  classes:
-    - Previous Members
-  status: alumni
-  start_year: 2024
-  end_year: 2025
 
 - name: Karmanya Raizada
-  role: Master Student (Master AI)
-  affiliation: Department of Advanced Computing Sciences, Maastricht University
-  bio: 'Karmanya completed his master’s thesis at ERNIS under the supervision of Dr. Guangzhi Tang during 2025–2026. Together with Joshua Kramer, he won the Most Creative Student Challenge Award at UbiComp/ISWC 2026 for “Poisoning the Hearth.” The project explored security threats to AI-powered smart homes and developed safeguards against misleading visual inputs, supervised by Dr. Theodor Schnitzler and Dr. Guangzhi Tang. <a href="https://www.ubicomp.org/ubicomp-iswc-2026/awards-all/">View the award</a>.'
-  photo: /assets/images/team/karmanya-raizada.png
-  classes:
-    - Previous Members
+  role: Master’s student in AI
   status: alumni
   start_year: 2025
   end_year: 2026
+  portrait: /assets/images/portraits/karmanya-raizada.webp
+  bio: Karmanya studied how misleading images can affect AI in smart homes.
+  topic: Smart home security
+  research: Karmanya and Joshua Kramer explored how misleading visual inputs could trick a smart home system. Their project, “Poisoning the Hearth,” proposed safeguards and won the Most Creative Student Challenge Award at UbiComp/ISWC 2026.
+  links:
+    - label: UbiComp award
+      url: https://www.ubicomp.org/ubicomp-iswc-2026/awards-all/
+  affiliation: Department of Advanced Computing Sciences, Maastricht University
 
 - name: Tauseef Ahmed
-  role: Master Student (Master AI)
-  affiliation: imec & Department of Advanced Computing Sciences, Maastricht University
-  bio: 'Tauseef finished his master thesis at imec working on event-driven state space models for speech recognition and neuromorphic software simulation. His project was jointly supervised by Kanishkan Vadivel (imec). The results of his thesis were published at IJCNN. <a href="https://ieeexplore.ieee.org/abstract/document/11729420">Read the paper</a>.'
-  photo: /assets/images/team/tauseef-ahmed.jpeg
-  classes:
-    - Previous Members
+  role: Master’s student in AI
   status: alumni
   start_year: 2025
   end_year: 2026
-
-- name: Tudor Hermenean
-  role: Master Student (Master AI)
+  portrait: /assets/images/portraits/tauseef-ahmed.webp
+  bio: Tauseef developed event-driven models for energy-efficient speech recognition.
+  topic: Speech recognition at the edge
+  research: During his thesis at imec, Tauseef studied event-driven state space models and simulated neuromorphic hardware. He presented his work on spiking and event-driven SpeechMamba models at IJCNN 2026 in Maastricht.
+  links:
+    - label: IJCNN 2026 paper
+      url: https://ieeexplore.ieee.org/abstract/document/11729420
   affiliation: imec & Department of Advanced Computing Sciences, Maastricht University
-  bio: 'Tudor completed his master’s research internship at ERNIS on low-latency person detection with event-based vision and FPGA-based AI acceleration. He built an object detection pipeline using a Prophesee 1Mpix event-based camera and AMD KV260. He is now working on his master’s thesis at imec under the continued supervision of Dr. Guangzhi Tang.'
-  photo: /assets/images/team/tudor-hermenean.jpeg
-  classes:
-    - Master Students
-  status: current
-  start_year: 2025
+
+- name: Sudi Wang
+  role: Master’s student in data science
+  status: alumni
+  start_year: 2024
+  end_year: 2025
+  portrait: /assets/images/portraits/sudi-wang.webp
+  bio: Sudi studied how to reduce the memory large language models need to generate text.
+  topic: Compressing language model memory
+  research: For her thesis in Data Science and Decision Making, Sudi used recurrent memory states to compress the key–value cache in language models. She received an invitation to present the work at NWO ICT.OPEN 2025.
+  affiliation: Department of Advanced Computing Sciences, Maastricht University
+
+- name: Francesca Rivelli
+  role: Master’s student in AI
+  status: alumni
+  start_year: 2024
+  end_year: 2025
+  portrait: /assets/images/portraits/francesca-rivelli.webp
+  bio: Francesca used spiking networks to decode signals recorded from the brain.
+  topic: Efficient neural decoding
+  research: During her ERNIS internship, Francesca studied how adaptive pruning could make spiking networks more efficient at decoding intracortical signals. She published the work at EMBC 2025 and presented a poster in Copenhagen.
+  links:
+    - label: EMBC 2025 paper
+      url: https://ieeexplore.ieee.org/abstract/document/11254088
+  affiliation: Department of Advanced Computing Sciences, Maastricht University
+
+- name: Ismael Gomez Garrido
+  role: Master’s student in AI
+  status: alumni
+  start_year: 2024
+  end_year: 2025
+  portrait: /assets/images/portraits/ismael-gomez.webp
+  bio: Ismael trained spiking networks using only integer arithmetic.
+  topic: Learning on embedded devices
+  research: Ismael’s thesis showed how spiking networks can learn from incoming data using integer arithmetic throughout training. He published the work at ICANN 2025 and gave an oral presentation in Kaunas, Lithuania.
+  links:
+    - label: ICANN 2025 paper
+      url: https://link.springer.com/chapter/10.1007/978-3-032-04558-4_45
+  affiliation: Department of Advanced Computing Sciences, Maastricht University

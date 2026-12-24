@@ -1,25 +1,28 @@
-<article class="member-card">
-  <div class="member-avatar" aria-hidden="true">
-    {% if include.member.photo %}
-      <img src="{{ include.member.photo | relative_url }}" alt="">
-    {% else %}
-      {{ include.member.name | slice: 0 }}
-    {% endif %}
-  </div>
-  <div>
-    <h3>{{ include.member.name }}</h3>
-    <p class="member-role">{{ include.member.role }}</p>
-    <p>{{ include.member.affiliation }}</p>
-    <p>{{ include.member.bio }}</p>
-    {% if include.member.interests %}
-      <p><strong>Interests:</strong> {{ include.member.interests | join: ", " }}</p>
-    {% endif %}
-    <p class="member-links">
-      {% if include.member.email %}<a href="mailto:{{ include.member.email }}">Email</a>{% endif %}
-      {% if include.member.website %}{% if include.member.email %} · {% endif %}<a href="{{ include.member.website }}">Website</a>{% endif %}
-    </p>
-    <p class="member-years">
-      {{ include.member.start_year }}{% if include.member.end_year %} - {{ include.member.end_year }}{% else %} - Present{% endif %}
-    </p>
+{% assign person = include.member %}
+<article class="member">
+  <div class="card-inner">
+    <div class="card-face card-front">
+      <img class="avatar{% unless person.portrait %} fallback{% endunless %}" width="115" height="115" alt=""
+           src="{{ person.portrait | default: '/assets/images/brand/ernis.svg' | relative_url }}" loading="lazy">
+      <h3>{{ person.name | escape }}</h3>
+      <p class="role">
+        {{ person.role | escape }}{% if person.end_year %} · {% if person.start_year and person.start_year != person.end_year %}{{ person.start_year }}–{% endif %}{{ person.end_year }}{% endif %}
+      </p>
+      <p>{{ person.bio | escape }}</p>
+      <button class="turn" type="button" aria-label="View research by {{ person.name | escape }}">View research <span aria-hidden="true">→</span></button>
+    </div>
+    <div class="card-face card-back">
+      <h3>{{ person.name | escape }}</h3>
+      <p class="topic">{{ person.topic | escape }}</p>
+      <p>{{ person.research | escape }}</p>
+      {% if person.links %}
+        <div class="research-links">
+          {% for link in person.links %}
+            <a href="{{ link.url | escape }}" target="_blank" rel="noopener">{{ link.label | escape }} <span aria-hidden="true">↗</span></a>
+          {% endfor %}
+        </div>
+      {% endif %}
+      <button class="turn" type="button" aria-label="Back to bio for {{ person.name | escape }}"><span aria-hidden="true">←</span> Back to bio</button>
+    </div>
   </div>
 </article>

@@ -1,6 +1,8 @@
 <header class="site-header">
   <div class="container header-inner">
-    <a class="site-title" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+    <a class="site-title" href="{{ '/' | relative_url }}">
+      <img src="{{ '/assets/images/brand/ernis.svg' | relative_url }}" alt="{{ site.title | escape }}" width="123" height="45">
+    </a>
     <nav aria-label="Primary">
       <ul class="nav-list">
         {% for item in site.data.navigation %}
