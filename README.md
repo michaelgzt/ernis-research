@@ -25,6 +25,10 @@ All entries in `_data/news.yml` appear in reverse date order. Add `month_only: t
   link_label: Read the preprint
 ```
 
+## Projects
+
+Edit `_data/projects.yml` to update the [funded projects page](https://www.tangguangzhi.com/projects/). Copy an entry for each new grant, in display order. Each output has a type, title, source and URL. Optional fields include `presentation` (such as Oral or J2C), `note`, `video` (YouTube) and `code`. The output count updates automatically.
+
 ## People
 
 Add an illustrated square portrait to `assets/images/portraits/` and an entry to `_data/team.yml`. Omit `portrait` to use the ERNIS logo. The first side displays the short bio. The reverse displays the topic, research description and optional links.

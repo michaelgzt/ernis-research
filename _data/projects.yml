@@ -1,0 +1,70 @@
+- title: Brain-inspired MatMul-free Deep Learning for Sustainable AI on Neuromorphic Processor
+  duration: 2025–2026
+  status: Completed
+  team:
+    - name: Guangzhi Tang
+      role: Project lead
+      portrait: /assets/images/portraits/guangzhi-tang.webp
+    - name: Laurent Chen
+      role: Junior researcher
+      portrait: /assets/images/portraits/laurent-chen.webp
+  collaborator: TU Dresden (DE)
+  findings: >-
+    We worked with TU Dresden to run neural networks on the SpiNNaker2 chip without
+    matrix multiplication. By letting layers process events as they arrive, we reduced
+    inference time while maintaining competitive accuracy.
+  funding:
+    funder: NWO
+    programme: AiNed XS Europe
+    description: >-
+      The Dutch Research Council (NWO) funded this work through AiNed XS Europe,
+      a programme supporting exploratory AI research with European partners.
+    number: NGF.1609.243.044
+    doi: 10.61686/MYMVX53467
+    url: https://www.nwo.nl/en/projects/mymvx53467
+  outputs:
+    - type: Talk
+      title: Fully asynchronous neural network for multi-core neuromorphic processor
+      source: Laurent Chen · ICNCE 2026
+      url: https://iffindico.fz-juelich.de/event/28/contributions/672/
+      video: https://www.youtube.com/watch?v=7-kPChNWQvw
+    - type: Software
+      title: Asynchronous event-driven neural network simulator
+      source: ERNIS Lab · GitHub
+      url: https://github.com/ERNIS-LAB/asynchronous-event-driven-neural-network-simulator
+    - type: Paper
+      title: Spiking and Event-driven Neuromorphic Mamba Models for Efficient Speech Recognition
+      source: IJCNN 2026
+      presentation: Oral
+      url: https://cris.maastrichtuniversity.nl/en/publications/spiking-and-event-driven-neuromorphic-mamba-models-for-efficient-/
+      code: https://github.com/ERNIS-LAB/speech-asr-neuromorphic-mamba
+    - type: Paper
+      title: Exploring the Limitations of Layer Synchronization in Spiking Neural Networks
+      source: TMLR 2025
+      presentation: J2C
+      note: Presented at NeurIPS 2026
+      url: https://openreview.net/forum?id=mfmAVwtMIk
+      code: https://github.com/RoelMK/asynctorch
+    - type: Paper
+      title: Full Integer Arithmetic Online Training for Spiking Neural Networks
+      source: ICANN 2025
+      presentation: Oral
+      url: https://link.springer.com/chapter/10.1007/978-3-032-04558-4_45
+      code: https://github.com/ERNIS-LAB/Integer-Arithmetic-SNN-Learning
+    - type: Paper
+      title: Context-aware Sparse Spatiotemporal Learning for Event-based Vision
+      source: IROS 2025
+      url: https://doi.org/10.1109/IROS60139.2025.11246424
+      code: https://github.com/ERNIS-LAB/CSSL-Event-Object-Detection
+    - type: Paper
+      title: Adaptively Pruned Spiking Neural Networks for Energy-Efficient Intracortical Neural Decoding
+      source: EMBC 2025
+      url: https://doi.org/10.1109/EMBC58623.2025.11254088
+    - type: Interview
+      title: Making artificial intelligence more sustainable by learning from the brain
+      source: NWO · 2026
+      url: https://www.nwo.nl/en/making-artificial-intelligence-more-sustainable-by-learning-from-the-brain
+    - type: News
+      title: NWO grant for UM research into deep learning
+      source: Maastricht University
+      url: https://www.maastrichtuniversity.nl/news/nwo-grant-um-research-deep-learning

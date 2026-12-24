@@ -1,0 +1,68 @@
+---
+layout: default
+title: Funded projects
+summary: Explore ERNIS research projects, collaborators, funding, publications, software and talks at Maastricht University.
+permalink: /projects/
+---
+<h1 class="page-title">{{ page.title }}</h1>
+{% for project in site.data.projects %}
+  {% assign grant = project.funding %}
+  <article class="project" aria-labelledby="project-{{ forloop.index }}">
+    <p class="project-dates">{{ project.duration | escape }} <span>{{ project.status | escape }}</span></p>
+    <div>
+      <h2 id="project-{{ forloop.index }}">{{ project.title | escape }}</h2>
+      <p class="project-funder">{{ grant.funder | escape }} · {{ grant.programme | escape }}</p>
+      <ul class="project-team" aria-label="Project team">
+        {% for member in project.team %}
+          <li>
+            <img src="{{ member.portrait | default: '/assets/images/brand/ernis-icon.svg' | relative_url }}" alt="" width="36" height="36">
+            <span>{{ member.name | escape }}<small>{{ member.role | escape }}</small></span>
+          </li>
+        {% endfor %}
+      </ul>
+      {% if project.collaborator %}
+        <p class="project-partner">Collaborator <strong>{{ project.collaborator | escape }}</strong></p>
+      {% endif %}
+      <details open>
+        <summary>Project and findings</summary>
+        <p>{{ project.findings | escape }}</p>
+      </details>
+      <details>
+        <summary>Funding and grant details</summary>
+        <div class="grant">
+          <div class="grant-heading">
+            <h3>{{ grant.programme | escape }}</h3>
+            <a href="{{ grant.url | escape }}" target="_blank" rel="noopener">{{ grant.funder | escape }} project record ↗</a>
+          </div>
+          <p>{{ grant.description | escape }}</p>
+          <p>Grant {{ grant.number | escape }}{% if grant.doi %} · <a href="https://doi.org/{{ grant.doi | escape }}" target="_blank" rel="noopener">Grant DOI ↗</a>{% endif %}</p>
+        </div>
+      </details>
+      {% if project.outputs.size > 0 %}
+        <details open>
+          <summary><span>Outputs and related work <small>({{ project.outputs.size }})</small></span></summary>
+          <ul class="project-outputs">
+            {% for output in project.outputs %}
+              <li class="output-{{ output.type | slugify }}">
+                <span class="output-type">{{ output.type | escape }}</span>
+                <div class="output-description">
+                  <a href="{{ output.url | escape }}" target="_blank" rel="noopener">{{ output.title | escape }}</a>
+                  <small>{{ output.source | escape }}{% if output.presentation %} · <strong>{{ output.presentation | escape }}</strong>{% endif %}{% if output.note %} · {{ output.note | escape }}{% endif %}</small>
+                </div>
+                {% if output.video %}
+                  <a class="output-link video" href="{{ output.video | escape }}" target="_blank" rel="noopener" aria-label="Watch {{ output.title | escape }} on YouTube">
+                    <svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="4" width="22" height="16" rx="5" fill="currentColor"/><path d="M10 8L17 12L10 16Z" fill="var(--surface)"/></svg>
+                    YouTube ↗
+                  </a>
+                {% endif %}
+                {% if output.code %}
+                  <a class="output-link" href="{{ output.code | escape }}" target="_blank" rel="noopener" aria-label="Code for {{ output.title | escape }}">Code ↗</a>
+                {% endif %}
+              </li>
+            {% endfor %}
+          </ul>
+        </details>
+      {% endif %}
+    </div>
+  </article>
+{% endfor %}
