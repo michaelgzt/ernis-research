@@ -15,6 +15,14 @@ layout: default
   </div>
 </section>
 
+{% if page.logo_note %}
+  <aside class="logo-note" aria-labelledby="logo-note-title">
+    <img src="{{ '/assets/images/brand/ernis-icon.svg' | relative_url }}" width="74" height="74" alt="">
+    <h2 id="logo-note-title">{{ page.logo_note.title | escape }}</h2>
+    <div>{{ page.logo_note.text | markdownify }}</div>
+  </aside>
+{% endif %}
+
 <section class="news" aria-labelledby="news-title">
   <h2 id="news-title">News</h2>
   {% assign news = site.data.news | sort: 'date' | reverse %}
