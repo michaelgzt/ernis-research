@@ -61,10 +61,12 @@
   portrait: /assets/images/portraits/joshua-kramer.webp
   bio: Joshua explores how small language models can support diabetes care on edge devices.
   topic: On-device AI for diabetes care
-  research: Joshua ran small language models on NVIDIA Jetson during his internship. He and Guangzhi Tang published a WearAgent paper on an interactive assistant for people with type 1 diabetes that uses continuous glucose readings. He now works on his thesis at imec.
+  research: Joshua ran small language models on NVIDIA Jetson during his internship. He and Guangzhi Tang published a WearAgent paper on an assistant that uses continuous glucose readings to help people manage type 1 diabetes. He also co-authored “Poisoning the Hearth” on smart home security. He now works on his thesis at imec.
   links:
-    - label: WearAgent 2026
-      url: https://wearagent.github.io/
+    - label: WearAgent 2026 paper
+      url: https://dl.acm.org/doi/abs/10.1145/3798063.3839198
+    - label: Poisoning the Hearth
+      url: https://dl.acm.org/doi/abs/10.1145/3798063.3837314
     - label: UbiComp award
       url: https://www.ubicomp.org/ubicomp-iswc-2026/awards-all/
   affiliation: imec & Department of Advanced Computing Sciences, Maastricht University
@@ -139,6 +141,8 @@
   topic: Smart home security
   research: Karmanya and Joshua Kramer explored how misleading visual inputs could trick a smart home system. Their project, “Poisoning the Hearth,” proposed safeguards and won the Most Creative Student Challenge Award at UbiComp/ISWC 2026.
   links:
+    - label: Poisoning the Hearth
+      url: https://dl.acm.org/doi/abs/10.1145/3798063.3837314
     - label: UbiComp award
       url: https://www.ubicomp.org/ubicomp-iswc-2026/awards-all/
   affiliation: Department of Advanced Computing Sciences, Maastricht University
